@@ -92,6 +92,26 @@ flowchart TD
 10. Research History
 11. Settings
 
+## Application Screenshots
+
+### Dashboard
+![Dashboard](docs/screenshots/dashboard.png)
+
+### Multi-Agent AI Research
+![AI Research](docs/screenshots/ai-research.png)
+
+### IPO Research
+![IPO Research](docs/screenshots/ipo-research.png)
+
+### Advanced Prospectus RAG
+![Prospectus RAG](docs/screenshots/prospectus-rag.png)
+
+### Watchlist Management
+![Watchlist](docs/screenshots/watchlist.png)
+
+### FastAPI Swagger Documentation
+![Swagger API](docs/screenshots/swagger-api.png)
+
 ## Local Setup
 
 See [LOCAL_SETUP.md](LOCAL_SETUP.md).
