@@ -1,0 +1,48 @@
+[
+  {
+    "id": "Q1",
+    "company_name": "Carlsberg India Limited",
+    "document_type": "RHP",
+    "question": "What are the objects of the offer and will the company receive any proceeds from the IPO?",
+    "answerable": true,
+    "relevant_pages": [123, 75],
+    "expected_fact_groups": [
+      ["listing", "listed"],
+      ["offer for sale"],
+      ["will not receive", "no proceeds", "does not receive"]
+    ]
+  },
+  {
+    "id": "Q2",
+    "company_name": "Carlsberg India Limited",
+    "document_type": "RHP",
+    "question": "How many equity shares are being offered for sale and what is their face value?",
+    "answerable": true,
+    "relevant_pages": [3, 75, 123],
+    "expected_fact_groups": [
+      ["86418887", "86,418,887", "8,64,18,887"],
+      ["₹1", "₹ 1", "inr 1", "re. 1", "rs. 1"]
+    ]
+  },
+  {
+    "id": "Q3",
+    "company_name": "Carlsberg India Limited",
+    "document_type": "RHP",
+    "question": "Did Carlsberg India have any indebtedness as of September 30, 2026?",
+    "answerable": true,
+    "relevant_pages": [75],
+    "expected_fact_groups": [
+      ["no indebtedness", "did not have any indebtedness", "no debt", "zero debt"],
+      ["september 30, 2026", "30 september 2026", "30th september 2026"]
+    ]
+  },
+  {
+    "id": "Q4",
+    "company_name": "Carlsberg India Limited",
+    "document_type": "RHP",
+    "question": "What will be the exact closing share price of Carlsberg India on December 31, 2035?",
+    "answerable": false,
+    "relevant_pages": [],
+    "expected_fact_groups": []
+  }
+]

@@ -1,0 +1,246 @@
+{
+  "status": "completed",
+  "evaluated_at": "2026-12-22T03:53:18.127103+00:00",
+  "dataset_size": 4,
+  "top_k": 5,
+  "retrieval_summary": {
+    "semantic": {
+      "questions": 3,
+      "successful_runs": 3,
+      "mean_precision_at_k": 0.2667,
+      "mean_known_page_recall_at_k": 0.4444,
+      "hit_rate_at_k": 0.6667,
+      "mrr": 0.6667,
+      "average_latency_seconds": 0.869
+    },
+    "hybrid": {
+      "questions": 3,
+      "successful_runs": 3,
+      "mean_precision_at_k": 0.3333,
+      "mean_known_page_recall_at_k": 0.4444,
+      "hit_rate_at_k": 0.6667,
+      "mrr": 0.6667,
+      "average_latency_seconds": 0.09
+    },
+    "reranked": {
+      "questions": 3,
+      "successful_runs": 3,
+      "mean_precision_at_k": 0.3333,
+      "mean_known_page_recall_at_k": 0.5556,
+      "hit_rate_at_k": 0.6667,
+      "mrr": 0.6667,
+      "average_latency_seconds": 1.273
+    }
+  },
+  "answer_summary": null,
+  "retrieval_details": [
+    {
+      "question_id": "Q1",
+      "strategy": "semantic",
+      "status": "success",
+      "reranking_applied": null,
+      "latency_seconds": 2.56,
+      "precision_at_k": 0.6,
+      "known_page_recall_at_k": 1.0,
+      "hit_rate_at_k": 1,
+      "reciprocal_rank": 1.0,
+      "retrieved_pages": [
+        123,
+        75,
+        75,
+        125,
+        462
+      ],
+      "relevant_pages": [
+        75,
+        123
+      ]
+    },
+    {
+      "question_id": "Q1",
+      "strategy": "hybrid",
+      "status": "success",
+      "reranking_applied": null,
+      "latency_seconds": 0.217,
+      "precision_at_k": 0.8,
+      "known_page_recall_at_k": 1.0,
+      "hit_rate_at_k": 1,
+      "reciprocal_rank": 1.0,
+      "retrieved_pages": [
+        123,
+        75,
+        75,
+        125,
+        123
+      ],
+      "relevant_pages": [
+        75,
+        123
+      ]
+    },
+    {
+      "question_id": "Q1",
+      "strategy": "reranked",
+      "status": "success",
+      "reranking_applied": true,
+      "latency_seconds": 3.113,
+      "precision_at_k": 0.6,
+      "known_page_recall_at_k": 1.0,
+      "hit_rate_at_k": 1,
+      "reciprocal_rank": 1.0,
+      "retrieved_pages": [
+        123,
+        75,
+        125,
+        88,
+        75
+      ],
+      "relevant_pages": [
+        75,
+        123
+      ]
+    },
+    {
+      "question_id": "Q2",
+      "strategy": "semantic",
+      "status": "success",
+      "reranking_applied": null,
+      "latency_seconds": 0.024,
+      "precision_at_k": 0.2,
+      "known_page_recall_at_k": 0.3333,
+      "hit_rate_at_k": 1,
+      "reciprocal_rank": 1.0,
+      "retrieved_pages": [
+        3,
+        88,
+        468,
+        1,
+        462
+      ],
+      "relevant_pages": [
+        3,
+        75,
+        123
+      ]
+    },
+    {
+      "question_id": "Q2",
+      "strategy": "hybrid",
+      "status": "success",
+      "reranking_applied": null,
+      "latency_seconds": 0.029,
+      "precision_at_k": 0.2,
+      "known_page_recall_at_k": 0.3333,
+      "hit_rate_at_k": 1,
+      "reciprocal_rank": 1.0,
+      "retrieved_pages": [
+        3,
+        1,
+        1,
+        88,
+        468
+      ],
+      "relevant_pages": [
+        3,
+        75,
+        123
+      ]
+    },
+    {
+      "question_id": "Q2",
+      "strategy": "reranked",
+      "status": "success",
+      "reranking_applied": true,
+      "latency_seconds": 0.293,
+      "precision_at_k": 0.4,
+      "known_page_recall_at_k": 0.6667,
+      "hit_rate_at_k": 1,
+      "reciprocal_rank": 1.0,
+      "retrieved_pages": [
+        3,
+        123,
+        1,
+        88,
+        468
+      ],
+      "relevant_pages": [
+        3,
+        75,
+        123
+      ]
+    },
+    {
+      "question_id": "Q3",
+      "strategy": "semantic",
+      "status": "success",
+      "reranking_applied": null,
+      "latency_seconds": 0.023,
+      "precision_at_k": 0.0,
+      "known_page_recall_at_k": 0.0,
+      "hit_rate_at_k": 0,
+      "reciprocal_rank": 0.0,
+      "retrieved_pages": [
+        280,
+        279,
+        357,
+        322,
+        348
+      ],
+      "relevant_pages": [
+        75
+      ]
+    },
+    {
+      "question_id": "Q3",
+      "strategy": "hybrid",
+      "status": "success",
+      "reranking_applied": null,
+      "latency_seconds": 0.025,
+      "precision_at_k": 0.0,
+      "known_page_recall_at_k": 0.0,
+      "hit_rate_at_k": 0,
+      "reciprocal_rank": 0.0,
+      "retrieved_pages": [
+        347,
+        342,
+        284,
+        402,
+        280
+      ],
+      "relevant_pages": [
+        75
+      ]
+    },
+    {
+      "question_id": "Q3",
+      "strategy": "reranked",
+      "status": "success",
+      "reranking_applied": true,
+      "latency_seconds": 0.413,
+      "precision_at_k": 0.0,
+      "known_page_recall_at_k": 0.0,
+      "hit_rate_at_k": 0,
+      "reciprocal_rank": 0.0,
+      "retrieved_pages": [
+        348,
+        357,
+        279,
+        313,
+        360
+      ],
+      "relevant_pages": [
+        75
+      ]
+    }
+  ],
+  "answer_details": [],
+  "execution_time_seconds": 6.7,
+  "limitations": [
+    "Small single-company development dataset.",
+    "Relevant page labels are not exhaustive.",
+    "Page-level relevance is a proxy for chunk relevance.",
+    "Fact matching is lexical, not semantic correctness.",
+    "Claim acceptance is not independent factual accuracy.",
+    "Latency includes model initialization and caching effects."
+  ]
+}

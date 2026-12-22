@@ -1,0 +1,16 @@
+.env
+
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
+data/documents/
+data/processed/
+data/vectorstore/
+data/cache/
+data/logs/
+data/reports/
+.streamlit/secrets.toml
