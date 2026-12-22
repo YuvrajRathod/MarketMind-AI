@@ -79,7 +79,7 @@ with st.sidebar:
         st.error("Backend unavailable")
         st.caption(str(exc))
 
-    st.caption("MarketMind AI v1.0")
+    st.caption("Made with ❤️ by Yuvraj Rathod")
 
 
 PAGE_RENDERERS[page]()
